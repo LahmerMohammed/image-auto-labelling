@@ -1,0 +1,4 @@
+image_id,filename,label,confidence,width,height
+68218f8fdfd44f2e9eaedbd8ab1a0785,person.jpeg,human,0.95,640,640
+b099d0cdd0e8423c9e38a421c53d26d1,person.jpeg,human,0.95,640,640
+f65a4918b3b54c3da8ed81d61e1a1853,person.jpeg,human,0.95,640,640
