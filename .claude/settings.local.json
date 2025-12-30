@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(xargs -I {} sh -c 'if [ -f \"\"{}\"\" ]; then echo \"\"{}\"\"; fi')",
+      "Bash(tree:*)",
+      "Bash(cat:*)",
+      "Bash(npx nuxi@latest init:*)"
+    ]
+  }
+}
